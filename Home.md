@@ -4,9 +4,8 @@
 
 Finalizamos as aulas do Módulo 4 é hora de colocar em prática!
 
-Obs: Realizar a atividade é crucial para consolidar os conhecimentos adquiridos durante a aula. Além disso, a conclusão das atividades é um pré-requisito essencial para participar da avaliação e concorrer à premiação do voucher GitHub Foundations.
 
-Objetivo: Esta atividade tem como objetivo ajudar vocês a entenderem e praticarem os conceitos básicos do GitHub Codespaces e do GitHub Actions, uma poderosa ferramenta de automação oferecida pelo GitHub para construir, testar e implantar seu código.
+****Objetivo****: Esta atividade tem como objetivo ajudar vocês a entenderem e praticarem os conceitos básicos do GitHub Codespaces e do GitHub Actions, uma poderosa ferramenta de automação oferecida pelo GitHub para construir, testar e implantar seu código.
 
 Criar um Repositório no GitHub:
  Crie um repositório no GitHub (assim como vocês fizerem nas atividades anteriores, e caso tenham dúvidas no video tem o passo a passo)
