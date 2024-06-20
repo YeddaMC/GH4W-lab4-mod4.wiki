@@ -2,8 +2,6 @@
 ## Atividade Módulo 4
 ### Laboratório – Módulo 4: Modern Development
 
-Finalizamos as aulas do Módulo 4 é hora de colocar em prática!
-
 
 ****Objetivo****: Esta atividade tem como objetivo ajudar vocês a entenderem e praticarem os conceitos básicos do GitHub Codespaces e do GitHub Actions, uma poderosa ferramenta de automação oferecida pelo GitHub para construir, testar e implantar seu código.
 
